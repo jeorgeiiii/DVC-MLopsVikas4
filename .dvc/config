@@ -1,0 +1,8 @@
+[core]
+    remote = myremote
+['remote "myrmeote"']
+    url = ../s3
+['remote "myemote"']
+    url = ../s3
+['remote "myremote"']
+    url = ../s3
